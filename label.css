@@ -1,0 +1,14 @@
+.hello #bye {
+  color: blue;
+  border-color: brown;
+  font-size: larger;
+  
+  padding: 30px;
+  margin: 30px;
+}
+ .hello #bye::placeholder{
+  color: rgb(70, 241, 184);
+}
+.hello {
+  background-color: aquamarine;
+}

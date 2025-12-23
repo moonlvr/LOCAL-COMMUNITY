@@ -1,0 +1,74 @@
+*{
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: black;
+}
+.myTable div{
+border: 1px solid black;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 5px;
+}
+.myTable{
+display: grid;
+grid-template-columns: 150px auto auto auto auto auto;
+grid-template-rows: 70px 80px 70px 70px 70px 70px 70px 70px 70px 70px 70px;
+border: 1px solid black;
+padding: 7px;
+background-color: black;
+
+}
+.myTable>div{
+  background-color: antiquewhite;
+}
+.day {
+  grid-column-start: 2;
+  grid-column-end: 7;
+}
+.myTable .math {
+  grid-column-start: 2;
+  grid-row-start: 3;
+  grid-row-end: 6;
+  background-color: lightblue;
+}
+.myTable .physics{
+  background-color: lightyellow;
+}
+.myTable .history {
+  background-color: lightgray;
+}
+.myTable .cs {
+  grid-row-end: span 3;
+  background-color: lightgreen;
+}
+.myTable .biology {
+  grid-row-end: span 3;
+  background: lightpink;
+}
+.myTable .chemistry {
+  background-color: #E6E6FA;
+}
+.myTable .english{
+  background-color: lightcoral;
+}
+.myTable .economics{
+  background-color: beige;
+}
+.myTable .literature{
+  grid-row-end: span 3;
+  background-color: #CBC3E3;
+}
+.myTable .english{
+  grid-row-end: span 3;
+}
+.myTable .pe{
+  background-color: teal;
+}
+h1{
+  text-align: center;
+}
+.myTable .time {
+  grid-area: 1;
+  grid-row-end: span 2 ;
+}

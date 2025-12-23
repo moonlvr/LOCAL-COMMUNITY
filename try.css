@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+div img {
+  width: 100px;
+  
+}
+.gallery{
+  display: grid;
+  grid-template-columns:1fr 1fr 1fr;
+  background-color: aqua;
+
+ 
+}
+

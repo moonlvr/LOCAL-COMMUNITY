@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Default behavior (content-box) */
+    .default-box {
+      width: 200px;
+      padding: 50px ;
+      border: 5px solid lightgray;
+      margin-bottom: 20px;
+      background-color: rgb(91, 182, 213);
+    }
+
+    /* Using box-sizing: border-box */
+    .border-box {
+      width: 200px;
+      padding: 50px;
+      border: 5px solid lightgray;
+      margin-bottom: 20px;
+      background-color: lightgreen;
+      box-sizing: border-box; /* Key difference here */
+    }
+    .default {
+      width: 180px;
+      padding-right: 20px;
+      border: 5px solid lightgray;
+      margin-bottom: 20px;
+      background-color: lightgreen;
+      box-sizing: border-box;/* Key difference here */
+    }
+  </style>
+</head>
+<body>
+  <h2>Default (content-box)</h2>
+  <div class="default-box">Total width: 250px</div>
+
+  <h2>With box-sizing: border-box</h2>
+  <div class="border-box">Total width: 200px</div>
+
+  <h2>With box-sizing: border-box</h2>
+  <div class="default">Total width: 200px</div>
+</body>
+</html>
